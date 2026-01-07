@@ -1,0 +1,15 @@
+.avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: inline-block;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    border: 3px solid rgba(255, 255, 255, 0.12);
+    transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.avatar:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+}
